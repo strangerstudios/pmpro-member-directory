@@ -118,12 +118,7 @@ function pmpromd_profile_shortcode( $atts, $content=null, $code="" ) {
 		if ( ! empty( $show_startdate ) ) {
 			$elements .= __( 'Start Date', 'pmpro-member-directory' ) . ',membership_startdate;';
 		}
-		if ( ! empty( $show_billing ) ) {
-			$elements .= __( 'Address', 'pmpro-member-directory' ) . ',pmpro_billing_address;';
-		}
-		if ( ! empty( $show_phone ) ) {
-			$elements .= __( 'Phone Number', 'pmpro-member-directory' ) . ',pmpro_bphone;';
-		}
+		// The deprecated show_billing and show_phone attributes no longer show anything.
 		if ( ! empty( $fields ) ) {
 			$elements .= $fields;
 		}
