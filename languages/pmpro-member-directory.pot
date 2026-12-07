@@ -146,6 +146,26 @@ msgstr ""
 msgid "Google Maps API Key"
 msgstr ""
 
+#: includes/google-maps/includes/admin.php:55
+msgid "Create a Map ID in the Google Cloud Console"
+msgstr ""
+
+#: includes/google-maps/includes/admin.php:55
+msgid "Optional, but required to use the newer advanced map markers."
+msgstr ""
+
+#: includes/google-maps/includes/admin.php:57
+msgid "Map ID in use."
+msgstr ""
+
+#: includes/google-maps/includes/admin.php:57
+msgid "The map styling is managed in the Google Cloud Console and the styles set through the pmpromd_map_styles filter are ignored."
+msgstr ""
+
+#: includes/google-maps/includes/admin.php:63
+msgid "Google Maps Map ID"
+msgstr ""
+
 #: includes/google-maps/includes/admin.php:133
 msgid "Membership Maps API Key Status"
 msgstr ""
