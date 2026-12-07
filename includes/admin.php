@@ -159,7 +159,8 @@ function pmpromd_maybe_strip_shortcodes( $content ) {
 
 	// When a post is shown, block comments and empty [embed] shortcodes are removed before other shortcodes run,
 	// which can join text split by them into a shortcode. Check a copy with them removed, and if that reveals
-	// a shortcode, keep the stripped copy instead. Only content hiding a shortcode this way is changed.
+	// a shortcode, save the stripped copy instead. That copy has no block comments or empty [embed] shortcodes
+	// left anywhere, so its blocks become classic content. Content that doesn't hide a shortcode this way is unchanged.
 	$joined_content = preg_replace( array( '/<!--\s*\/?wp:.*?-->/s', '/\[embed\b[^\]]*\]\s*\[\/embed\]/i' ), '', $content );
 	$stripped_joined_content = $joined_content;
 	do {
