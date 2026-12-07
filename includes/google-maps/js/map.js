@@ -98,7 +98,7 @@ function pmpromd_init_map(){
 			}
 
 			//Click handler shared by both marker types
-			var pmpromd_marker_click_handler = (function(pmpromd_marker,content,pmpromd_infowindow){ 
+			var pmpromd_marker_click_handler = (function(pmpromd_marker,content,pmpromd_infowindow){
 			    return function() {
 			    	//Close all other pmpromd_infowindows before we open a new one
 			    	for( pmpromd_marker_window_index = 0; pmpromd_marker_window_index < pmpromd_infowindows.length; pmpromd_marker_window_index++ ){

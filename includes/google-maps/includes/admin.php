@@ -40,8 +40,8 @@ add_filter( 'pmpro_custom_advanced_settings', 'pmpromd_add_google_maps_api_key_s
 
 /**
  * Adds the Google Map ID field to advanced settings page
- * Note: The filter escapes during it's output and not needed within this function.
- * 
+ * Note: The filter escapes during its output and no escaping is needed within this function.
+ *
  * @since 2.4
  * 
  * @param array $fields The existing fields on the PMPro Advanced Settings page.
