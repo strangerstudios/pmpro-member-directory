@@ -2,40 +2,40 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Member Directory Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Member Directory Add On 2.3.4\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-11T15:29:56+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-07T20:30:40+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Member Directory Add On 2.4\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-member-directory\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-member-directory.php
+#: pmpro-member-directory.php:3
 msgid "Paid Memberships Pro - Member Directory Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-member-directory.php
+#: pmpro-member-directory.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/member-directory/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-member-directory.php
+#: pmpro-member-directory.php:5
 msgid "Adds a customizable Member Directory and Member Profiles to your membership site."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-member-directory.php
+#: pmpro-member-directory.php:7
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-member-directory.php
+#: pmpro-member-directory.php:8
 msgid "https://www.paidmembershipspro.com/"
 msgstr ""
 
@@ -66,6 +66,7 @@ msgstr ""
 #: includes/admin.php:190
 #: includes/admin.php:197
 #: includes/admin.php:203
+#: includes/admin.php:218
 msgid "View Documentation"
 msgstr ""
 
@@ -75,6 +76,7 @@ msgstr ""
 #: includes/admin.php:190
 #: includes/admin.php:197
 #: includes/admin.php:203
+#: includes/admin.php:218
 msgid "Docs"
 msgstr ""
 
@@ -84,6 +86,7 @@ msgstr ""
 #: includes/admin.php:191
 #: includes/admin.php:198
 #: includes/admin.php:204
+#: includes/admin.php:219
 msgid "Visit Customer Support Forum"
 msgstr ""
 
@@ -93,16 +96,17 @@ msgstr ""
 #: includes/admin.php:191
 #: includes/admin.php:198
 #: includes/admin.php:204
+#: includes/admin.php:219
 msgid "Support"
 msgstr ""
 
 #: templates/directory.php:146
-#: templates/profile.php:236
 #: templates/directory.php:167
+#: templates/directory.php:175
+#: templates/profile.php:236
 #: templates/profile.php:241
 #: templates/profile.php:244
 #: templates/profile.php:260
-#: templates/directory.php:175
 #: includes/search.php:20
 #: includes/search.php:24
 msgid "Search for:"
@@ -110,17 +114,17 @@ msgstr ""
 
 #: templates/directory.php:147
 #: templates/directory.php:150
-#: templates/profile.php:237
-#: templates/profile.php:240
 #: templates/directory.php:168
 #: templates/directory.php:172
+#: templates/directory.php:176
+#: templates/directory.php:180
+#: templates/profile.php:237
+#: templates/profile.php:240
 #: templates/profile.php:242
 #: templates/profile.php:245
 #: templates/profile.php:248
 #: templates/profile.php:261
 #: templates/profile.php:264
-#: templates/directory.php:176
-#: templates/directory.php:180
 #: includes/search.php:21
 #: includes/search.php:25
 msgid "Search Members"
@@ -143,6 +147,7 @@ msgstr ""
 #: templates/directory.php:215
 #: templates/directory.php:309
 #: templates/directory.php:323
+#: templates/directory.php:322
 msgid "Viewing All Profiles"
 msgstr ""
 
@@ -156,6 +161,7 @@ msgstr ""
 #: templates/directory.php:222
 #: templates/directory.php:316
 #: templates/directory.php:330
+#: templates/directory.php:329
 msgid "Showing 1 Result"
 msgstr ""
 
@@ -170,193 +176,190 @@ msgstr ""
 #: templates/directory.php:225
 #: templates/directory.php:319
 #: templates/directory.php:333
+#: templates/directory.php:332
 #, php-format
 msgid "Showing %1$s-%2$s of %3$s Results"
 msgstr ""
 
 #: templates/directory.php:242
-#: blocks/directory/templates/table.js:15
 #: templates/directory.php:280
 #: templates/directory.php:282
 #: templates/directory.php:290
 #: templates/directory.php:204
 #: templates/directory.php:206
-#: blocks/src/directory/templates/table.js:15
 #: templates/directory.php:233
-#: blocks/dist/directory/block.build.js:958
-#: blocks/dist/directory/block.build.js:440
 #: templates/directory.php:249
-#: blocks/src/directory/templates/table.js:16
 #: templates/directory.php:262
 #: templates/directory.php:269
 #: templates/directory.php:101
 #: templates/directory.php:115
+#: blocks/directory/templates/table.js:15
+#: blocks/src/directory/templates/table.js:15
+#: blocks/src/directory/templates/table.js:16
+#: blocks/dist/directory/block.build.js:958
+#: blocks/dist/directory/block.build.js:440
 msgid "Avatar"
 msgstr ""
 
 #: templates/directory.php:246
-#: blocks/directory/templates/table.js:16
 #: templates/directory.php:284
 #: templates/directory.php:286
 #: templates/directory.php:294
 #: templates/directory.php:206
 #: templates/directory.php:208
-#: blocks/src/directory/templates/table.js:16
 #: templates/directory.php:235
-#: blocks/dist/directory/block.build.js:960
-#: blocks/dist/directory/block.build.js:441
 #: templates/directory.php:251
-#: blocks/src/directory/templates/table.js:17
 #: templates/directory.php:264
 #: templates/directory.php:271
 #: templates/directory.php:103
 #: templates/directory.php:117
+#: blocks/directory/templates/table.js:16
+#: blocks/src/directory/templates/table.js:16
+#: blocks/src/directory/templates/table.js:17
+#: blocks/dist/directory/block.build.js:960
+#: blocks/dist/directory/block.build.js:441
 msgid "Member"
 msgstr ""
 
 #: templates/directory.php:250
 #: templates/directory.php:452
-#: templates/profile.php:303
-#: blocks/directory/templates/table.js:17
-#: blocks/profile/block.js:194
 #: templates/directory.php:288
-#: templates/profile.php:309
 #: templates/directory.php:290
-#: templates/profile.php:312
-#: templates/profile.php:328
 #: templates/directory.php:298
 #: templates/directory.php:214
-#: templates/profile.php:82
-#: blocks/profile/block.js:195
 #: templates/directory.php:216
-#: blocks/dist/profile/block.build.js:1
-#: blocks/src/directory/templates/table.js:17
-#: blocks/src/profile/block.js:195
 #: templates/directory.php:243
-#: templates/profile.php:89
-#: blocks/dist/directory/block.build.js:963
-#: blocks/dist/profile/block.build.js:664
-#: blocks/src/profile/block.js:267
-#: blocks/dist/directory/block.build.js:442
-#: blocks/dist/profile/block.build.js:432
-#: templates/profile.php:101
 #: templates/directory.php:259
-#: templates/profile.php:102
-#: blocks/src/directory/templates/table.js:18
-#: blocks/src/profile/block.js:292
 #: templates/directory.php:272
-#: templates/profile.php:108
 #: templates/directory.php:279
-#: templates/profile.php:112
 #: templates/directory.php:111
 #: templates/directory.php:125
+#: templates/profile.php:303
+#: templates/profile.php:309
+#: templates/profile.php:312
+#: templates/profile.php:328
+#: templates/profile.php:82
+#: templates/profile.php:89
+#: templates/profile.php:101
+#: templates/profile.php:102
+#: templates/profile.php:108
+#: templates/profile.php:112
+#: blocks/directory/templates/table.js:17
+#: blocks/profile/block.js:194
+#: blocks/profile/block.js:195
+#: blocks/dist/profile/block.build.js:1
+#: blocks/dist/profile/block.build.js:664
+#: blocks/dist/profile/block.build.js:432
+#: blocks/src/directory/templates/table.js:17
+#: blocks/src/directory/templates/table.js:18
+#: blocks/src/profile/block.js:195
+#: blocks/src/profile/block.js:267
+#: blocks/src/profile/block.js:292
+#: blocks/dist/directory/block.build.js:963
+#: blocks/dist/directory/block.build.js:442
 msgid "Email Address"
 msgstr ""
 
 #: templates/directory.php:255
-#: blocks/directory/templates/table.js:18
 #: templates/directory.php:293
 #: templates/directory.php:295
 #: templates/directory.php:303
+#: blocks/directory/templates/table.js:18
 #: blocks/src/directory/templates/table.js:18
+#: blocks/src/directory/templates/table.js:19
 #: blocks/dist/directory/block.build.js:966
 #: blocks/dist/directory/block.build.js:443
-#: blocks/src/directory/templates/table.js:19
 msgid "More Information"
 msgstr ""
 
 #: templates/directory.php:260
 #: templates/directory.php:458
-#: templates/profile.php:309
-#: blocks/directory/templates/table.js:19
-#: blocks/profile/block.js:199
 #: templates/directory.php:298
 #: templates/directory.php:488
-#: templates/profile.php:315
 #: templates/directory.php:300
 #: templates/directory.php:490
-#: templates/profile.php:318
 #: templates/directory.php:498
-#: templates/profile.php:334
 #: templates/directory.php:308
 #: templates/directory.php:506
 #: templates/directory.php:218
-#: templates/profile.php:86
-#: blocks/profile/block.js:200
 #: templates/directory.php:220
-#: blocks/dist/profile/block.build.js:1
-#: blocks/src/directory/templates/table.js:19
-#: blocks/src/profile/block.js:200
 #: templates/directory.php:247
-#: templates/profile.php:93
-#: blocks/dist/directory/block.build.js:969
-#: blocks/dist/profile/block.build.js:673
-#: blocks/src/profile/block.js:272
-#: blocks/dist/directory/block.build.js:444
-#: blocks/dist/profile/block.build.js:437
-#: templates/profile.php:105
 #: templates/directory.php:263
-#: templates/profile.php:106
-#: blocks/src/directory/templates/table.js:20
-#: blocks/src/profile/block.js:297
 #: templates/directory.php:276
-#: templates/profile.php:112
 #: templates/directory.php:283
-#: templates/profile.php:116
 #: templates/directory.php:115
 #: templates/directory.php:129
+#: templates/profile.php:309
+#: templates/profile.php:315
+#: templates/profile.php:318
+#: templates/profile.php:334
+#: templates/profile.php:86
+#: templates/profile.php:93
+#: templates/profile.php:105
+#: templates/profile.php:106
+#: templates/profile.php:112
+#: templates/profile.php:116
+#: blocks/directory/templates/table.js:19
+#: blocks/profile/block.js:199
+#: blocks/profile/block.js:200
+#: blocks/dist/profile/block.build.js:1
+#: blocks/dist/profile/block.build.js:673
+#: blocks/dist/profile/block.build.js:437
+#: blocks/src/directory/templates/table.js:19
+#: blocks/src/directory/templates/table.js:20
+#: blocks/src/profile/block.js:200
+#: blocks/src/profile/block.js:272
+#: blocks/src/profile/block.js:297
+#: blocks/dist/directory/block.build.js:969
+#: blocks/dist/directory/block.build.js:444
 msgid "Level"
 msgstr ""
 
 #: templates/directory.php:265
 #: templates/directory.php:483
-#: templates/profile.php:315
-#: blocks/directory/templates/table.js:20
-#: blocks/profile/block.js:204
 #: templates/directory.php:303
 #: templates/directory.php:513
-#: templates/profile.php:321
 #: templates/directory.php:305
 #: templates/directory.php:515
-#: templates/profile.php:324
 #: templates/directory.php:523
-#: templates/profile.php:340
 #: templates/directory.php:313
 #: templates/directory.php:531
 #: templates/directory.php:221
-#: templates/profile.php:89
-#: blocks/profile/block.js:205
 #: templates/directory.php:223
-#: blocks/dist/profile/block.build.js:1
-#: blocks/src/directory/templates/table.js:20
-#: blocks/src/profile/block.js:205
 #: templates/directory.php:250
-#: templates/profile.php:96
-#: blocks/dist/directory/block.build.js:972
-#: blocks/dist/profile/block.build.js:682
-#: blocks/src/profile/block.js:277
-#: blocks/dist/directory/block.build.js:445
-#: blocks/dist/profile/block.build.js:442
-#: templates/profile.php:108
 #: templates/directory.php:266
-#: templates/profile.php:109
-#: blocks/src/directory/templates/table.js:21
-#: blocks/src/profile/block.js:302
 #: templates/directory.php:279
-#: templates/profile.php:115
 #: templates/directory.php:286
-#: templates/profile.php:119
 #: templates/directory.php:118
 #: templates/directory.php:132
+#: templates/profile.php:315
+#: templates/profile.php:321
+#: templates/profile.php:324
+#: templates/profile.php:340
+#: templates/profile.php:89
+#: templates/profile.php:96
+#: templates/profile.php:108
+#: templates/profile.php:109
+#: templates/profile.php:115
+#: templates/profile.php:119
+#: blocks/directory/templates/table.js:20
+#: blocks/profile/block.js:204
+#: blocks/profile/block.js:205
+#: blocks/dist/profile/block.build.js:1
+#: blocks/dist/profile/block.build.js:682
+#: blocks/dist/profile/block.build.js:442
+#: blocks/src/directory/templates/table.js:20
+#: blocks/src/directory/templates/table.js:21
+#: blocks/src/profile/block.js:205
+#: blocks/src/profile/block.js:277
+#: blocks/src/profile/block.js:302
+#: blocks/dist/directory/block.build.js:972
+#: blocks/dist/directory/block.build.js:445
 msgid "Start Date"
 msgstr ""
 
 #: templates/directory.php:416
 #: templates/directory.php:554
-#: blocks/directory/templates/table.js:31
-#: blocks/directory/templates/table.js:40
-#: blocks/directory/templates/table.js:49
-#: blocks/directory/templates/table.js:58
 #: templates/directory.php:444
 #: templates/directory.php:582
 #: templates/directory.php:446
@@ -369,13 +372,36 @@ msgstr ""
 #: templates/directory.php:382
 #: templates/directory.php:331
 #: templates/directory.php:384
+#: templates/directory.php:367
+#: templates/directory.php:420
+#: templates/directory.php:383
+#: templates/directory.php:436
+#: templates/directory.php:396
+#: templates/directory.php:449
+#: templates/directory.php:403
+#: templates/directory.php:456
+#: templates/directory.php:507
+#: templates/directory.php:468
+#: templates/directory.php:521
+#: templates/directory.php:467
+#: templates/directory.php:520
+#: blocks/directory/templates/table.js:31
+#: blocks/directory/templates/table.js:40
+#: blocks/directory/templates/table.js:49
+#: blocks/directory/templates/table.js:58
 #: blocks/src/directory/templates/table.js:31
 #: blocks/src/directory/templates/table.js:40
 #: blocks/src/directory/templates/table.js:49
 #: blocks/src/directory/templates/table.js:58
+#: blocks/src/directory/templates/table.js:33
+#: blocks/src/directory/templates/table.js:42
+#: blocks/src/directory/templates/table.js:51
+#: blocks/src/directory/templates/table.js:60
 #: includes/google-maps/includes/functions.php:287
-#: templates/directory.php:367
-#: templates/directory.php:420
+#: includes/google-maps/includes/functions.php:286
+#: includes/google-maps/includes/functions.php:302
+#: includes/google-maps/includes/functions.php:308
+#: includes/google-maps/includes/functions.php:312
 #: blocks/dist/directory/block.build.js:1000
 #: blocks/dist/directory/block.build.js:1024
 #: blocks/dist/directory/block.build.js:1048
@@ -384,23 +410,6 @@ msgstr ""
 #: blocks/dist/directory/block.build.js:465
 #: blocks/dist/directory/block.build.js:474
 #: blocks/dist/directory/block.build.js:483
-#: includes/google-maps/includes/functions.php:286
-#: includes/google-maps/includes/functions.php:302
-#: templates/directory.php:383
-#: templates/directory.php:436
-#: blocks/src/directory/templates/table.js:33
-#: blocks/src/directory/templates/table.js:42
-#: blocks/src/directory/templates/table.js:51
-#: blocks/src/directory/templates/table.js:60
-#: includes/google-maps/includes/functions.php:308
-#: templates/directory.php:396
-#: templates/directory.php:449
-#: includes/google-maps/includes/functions.php:312
-#: templates/directory.php:403
-#: templates/directory.php:456
-#: templates/directory.php:507
-#: templates/directory.php:468
-#: templates/directory.php:521
 msgid "View Profile"
 msgstr ""
 
@@ -422,26 +431,28 @@ msgid "within <em>%s</em>."
 msgstr ""
 
 #: templates/directory.php:581
-#: templates/profile.php:431
 #: templates/directory.php:609
-#: templates/profile.php:429
 #: templates/directory.php:611
 #: templates/directory.php:619
-#: templates/profile.php:460
 #: templates/directory.php:627
 #: templates/directory.php:180
-#: templates/profile.php:185
 #: templates/directory.php:207
-#: templates/profile.php:229
-#: templates/profile.php:239
 #: templates/directory.php:223
-#: templates/profile.php:240
 #: templates/directory.php:236
-#: templates/profile.php:246
 #: templates/directory.php:243
-#: templates/profile.php:250
 #: templates/directory.php:337
 #: templates/directory.php:351
+#: templates/directory.php:350
+#: templates/profile.php:431
+#: templates/profile.php:429
+#: templates/profile.php:460
+#: templates/profile.php:185
+#: templates/profile.php:229
+#: templates/profile.php:239
+#: templates/profile.php:240
+#: templates/profile.php:246
+#: templates/profile.php:250
+#: templates/profile.php:245
 msgid "View All Members"
 msgstr ""
 
@@ -463,65 +474,65 @@ msgid "Next"
 msgstr ""
 
 #: templates/profile.php:297
-#: blocks/profile/block.js:189
 #: templates/profile.php:303
 #: templates/profile.php:306
 #: templates/profile.php:322
 #: templates/profile.php:79
-#: blocks/profile/block.js:190
-#: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:190
 #: templates/profile.php:86
-#: blocks/dist/profile/block.build.js:655
-#: blocks/src/profile/block.js:262
-#: blocks/dist/profile/block.build.js:427
 #: templates/profile.php:98
 #: templates/profile.php:99
-#: blocks/src/profile/block.js:287
 #: templates/profile.php:105
 #: templates/profile.php:109
+#: blocks/profile/block.js:189
+#: blocks/profile/block.js:190
+#: blocks/dist/profile/block.build.js:1
+#: blocks/dist/profile/block.build.js:655
+#: blocks/dist/profile/block.build.js:427
+#: blocks/src/profile/block.js:190
+#: blocks/src/profile/block.js:262
+#: blocks/src/profile/block.js:287
 msgid "Biographical Info"
 msgstr ""
 
 #: templates/profile.php:321
-#: blocks/profile/block.js:209
 #: templates/profile.php:327
 #: templates/profile.php:330
 #: templates/profile.php:354
 #: templates/profile.php:92
-#: blocks/profile/block.js:210
-#: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:210
 #: templates/profile.php:99
-#: blocks/dist/profile/block.build.js:691
-#: blocks/src/profile/block.js:282
-#: blocks/dist/profile/block.build.js:447
 #: templates/profile.php:111
 #: templates/profile.php:112
-#: blocks/src/profile/block.js:307
 #: templates/profile.php:118
 #: templates/profile.php:122
+#: blocks/profile/block.js:209
+#: blocks/profile/block.js:210
+#: blocks/dist/profile/block.build.js:1
+#: blocks/dist/profile/block.build.js:691
+#: blocks/dist/profile/block.build.js:447
+#: blocks/src/profile/block.js:210
+#: blocks/src/profile/block.js:282
+#: blocks/src/profile/block.js:307
 msgid "Address"
 msgstr ""
 
 #: templates/profile.php:335
-#: blocks/profile/block.js:219
 #: templates/profile.php:341
 #: templates/profile.php:344
 #: templates/profile.php:368
 #: templates/profile.php:95
-#: blocks/profile/block.js:220
-#: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:220
 #: templates/profile.php:102
-#: blocks/dist/profile/block.build.js:700
-#: blocks/src/profile/block.js:292
-#: blocks/dist/profile/block.build.js:457
 #: templates/profile.php:114
 #: templates/profile.php:115
-#: blocks/src/profile/block.js:317
 #: templates/profile.php:121
 #: templates/profile.php:125
+#: blocks/profile/block.js:219
+#: blocks/profile/block.js:220
+#: blocks/dist/profile/block.build.js:1
+#: blocks/dist/profile/block.build.js:700
+#: blocks/dist/profile/block.build.js:457
+#: blocks/src/profile/block.js:220
+#: blocks/src/profile/block.js:292
+#: blocks/src/profile/block.js:317
 msgid "Phone Number"
 msgstr ""
 
@@ -541,81 +552,81 @@ msgstr ""
 
 #: blocks/directory/block.js:148
 #: blocks/src/directory/block.js:147
-#: blocks/dist/directory/block.build.js:1397
 #: blocks/src/directory/block.js:171
-#: blocks/dist/directory/block.build.js:739
 #: blocks/src/directory/block.js:170
+#: blocks/dist/directory/block.build.js:1397
+#: blocks/dist/directory/block.build.js:739
 msgid "Levels Selected: "
 msgstr ""
 
 #: blocks/directory/block.js:157
 #: blocks/src/directory/block.js:156
-#: blocks/dist/directory/block.build.js:1402
 #: blocks/src/directory/block.js:180
+#: blocks/dist/directory/block.build.js:1402
 #: blocks/dist/directory/block.build.js:748
 msgid "Display Options"
 msgstr ""
 
 #: blocks/directory/block.js:161
 #: blocks/src/directory/block.js:160
-#: blocks/dist/directory/block.build.js:1405
 #: blocks/src/directory/block.js:184
-#: blocks/dist/directory/block.build.js:752
 #: blocks/src/directory/block.js:186
+#: blocks/dist/directory/block.build.js:1405
+#: blocks/dist/directory/block.build.js:752
 msgid "Select levels"
 msgstr ""
 
 #: blocks/directory/block.js:162
 #: blocks/src/directory/block.js:161
-#: blocks/dist/directory/block.build.js:1406
 #: blocks/src/directory/block.js:185
-#: blocks/dist/directory/block.build.js:753
 #: blocks/src/directory/block.js:187
+#: blocks/dist/directory/block.build.js:1406
+#: blocks/dist/directory/block.build.js:753
 msgid "List of level IDs that allow profiles. Default: All"
 msgstr ""
 
 #: blocks/directory/block.js:173
 #: blocks/src/directory/block.js:172
-#: blocks/dist/directory/block.build.js:1423
 #: blocks/src/directory/block.js:196
-#: blocks/dist/directory/block.build.js:764
 #: blocks/src/directory/block.js:200
+#: blocks/dist/directory/block.build.js:1423
+#: blocks/dist/directory/block.build.js:764
 msgid "div"
 msgstr ""
 
 #: blocks/directory/block.js:174
 #: blocks/src/directory/block.js:173
-#: blocks/dist/directory/block.build.js:1426
 #: blocks/src/directory/block.js:197
-#: blocks/dist/directory/block.build.js:765
 #: blocks/src/directory/block.js:201
+#: blocks/dist/directory/block.build.js:1426
+#: blocks/dist/directory/block.build.js:765
 msgid "table"
 msgstr ""
 
 #: blocks/directory/block.js:175
 #: blocks/src/directory/block.js:174
-#: blocks/dist/directory/block.build.js:1429
 #: blocks/src/directory/block.js:198
-#: blocks/dist/directory/block.build.js:766
 #: blocks/src/directory/block.js:202
+#: blocks/dist/directory/block.build.js:1429
+#: blocks/dist/directory/block.build.js:766
 msgid "2col"
 msgstr ""
 
 #: blocks/directory/block.js:176
 #: blocks/src/directory/block.js:175
-#: blocks/dist/directory/block.build.js:1432
 #: blocks/src/directory/block.js:199
-#: blocks/dist/directory/block.build.js:767
 #: blocks/src/directory/block.js:203
+#: blocks/dist/directory/block.build.js:1432
+#: blocks/dist/directory/block.build.js:767
 msgid "3col"
 msgstr ""
 
 #: blocks/directory/block.js:177
 #: blocks/src/directory/block.js:176
-#: blocks/dist/directory/block.build.js:1435
 #: blocks/src/directory/block.js:200
-#: blocks/dist/directory/block.build.js:768
 #: blocks/src/directory/block.js:204
+#: blocks/dist/directory/block.build.js:1435
+#: blocks/dist/directory/block.build.js:768
 msgid "4col"
 msgstr ""
 
@@ -623,115 +634,115 @@ msgstr ""
 #: blocks/profile/block.js:168
 #: blocks/profile/block.js:169
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/directory/block.js:225
-#: blocks/src/profile/block.js:169
-#: blocks/dist/directory/block.build.js:1553
 #: blocks/dist/profile/block.build.js:595
-#: blocks/src/directory/block.js:292
-#: blocks/src/profile/block.js:237
-#: blocks/dist/directory/block.build.js:860
 #: blocks/dist/profile/block.build.js:402
+#: blocks/src/directory/block.js:225
+#: blocks/src/directory/block.js:292
 #: blocks/src/directory/block.js:315
+#: blocks/src/profile/block.js:169
+#: blocks/src/profile/block.js:237
 #: blocks/src/profile/block.js:261
+#: blocks/dist/directory/block.build.js:1553
+#: blocks/dist/directory/block.build.js:860
 msgid "Extra Fields"
 msgstr ""
 
 #: blocks/directory/block.js:237
 #: blocks/src/directory/block.js:236
-#: blocks/dist/directory/block.build.js:1565
 #: blocks/src/directory/block.js:303
-#: blocks/dist/directory/block.build.js:871
 #: blocks/src/directory/block.js:327
+#: blocks/dist/directory/block.build.js:1565
+#: blocks/dist/directory/block.build.js:871
 msgid "Filtering Options"
 msgstr ""
 
 #: blocks/directory/block.js:244
 #: blocks/src/directory/block.js:243
-#: blocks/dist/directory/block.build.js:1575
 #: blocks/src/directory/block.js:310
-#: blocks/dist/directory/block.build.js:878
 #: blocks/src/directory/block.js:336
+#: blocks/dist/directory/block.build.js:1575
+#: blocks/dist/directory/block.build.js:878
 msgid "Display Name"
 msgstr ""
 
 #: blocks/directory/block.js:245
 #: blocks/src/directory/block.js:244
-#: blocks/dist/directory/block.build.js:1578
 #: blocks/src/directory/block.js:311
-#: blocks/dist/directory/block.build.js:879
 #: blocks/src/directory/block.js:337
+#: blocks/dist/directory/block.build.js:1578
+#: blocks/dist/directory/block.build.js:879
 msgid "User Email"
 msgstr ""
 
 #: blocks/directory/block.js:246
 #: blocks/src/directory/block.js:245
-#: blocks/dist/directory/block.build.js:1581
 #: blocks/src/directory/block.js:312
-#: blocks/dist/directory/block.build.js:880
 #: blocks/src/directory/block.js:338
+#: blocks/dist/directory/block.build.js:1581
+#: blocks/dist/directory/block.build.js:880
 msgid "User Login"
 msgstr ""
 
 #: blocks/directory/block.js:247
 #: blocks/src/directory/block.js:246
-#: blocks/dist/directory/block.build.js:1584
 #: blocks/src/directory/block.js:313
-#: blocks/dist/directory/block.build.js:881
 #: blocks/src/directory/block.js:339
+#: blocks/dist/directory/block.build.js:1584
+#: blocks/dist/directory/block.build.js:881
 msgid "User Registered"
 msgstr ""
 
 #: blocks/directory/block.js:248
 #: blocks/src/directory/block.js:247
-#: blocks/dist/directory/block.build.js:1587
 #: blocks/src/directory/block.js:314
-#: blocks/dist/directory/block.build.js:882
 #: blocks/src/directory/block.js:340
+#: blocks/dist/directory/block.build.js:1587
+#: blocks/dist/directory/block.build.js:882
 msgid "Membership Level"
 msgstr ""
 
 #: blocks/directory/block.js:249
 #: blocks/src/directory/block.js:248
-#: blocks/dist/directory/block.build.js:1590
 #: blocks/src/directory/block.js:315
-#: blocks/dist/directory/block.build.js:883
 #: blocks/src/directory/block.js:341
+#: blocks/dist/directory/block.build.js:1590
+#: blocks/dist/directory/block.build.js:883
 msgid "Membership Start Date"
 msgstr ""
 
 #: blocks/directory/block.js:250
 #: blocks/src/directory/block.js:249
-#: blocks/dist/directory/block.build.js:1593
 #: blocks/src/directory/block.js:316
-#: blocks/dist/directory/block.build.js:884
 #: blocks/src/directory/block.js:342
+#: blocks/dist/directory/block.build.js:1593
+#: blocks/dist/directory/block.build.js:884
 msgid "Join Date"
 msgstr ""
 
 #: blocks/directory/block.js:259
 #: blocks/src/directory/block.js:258
-#: blocks/dist/directory/block.build.js:1605
 #: blocks/src/directory/block.js:325
-#: blocks/dist/directory/block.build.js:893
 #: blocks/src/directory/block.js:353
+#: blocks/dist/directory/block.build.js:1605
+#: blocks/dist/directory/block.build.js:893
 msgid "ASC"
 msgstr ""
 
 #: blocks/directory/block.js:260
 #: blocks/src/directory/block.js:259
-#: blocks/dist/directory/block.build.js:1608
 #: blocks/src/directory/block.js:326
-#: blocks/dist/directory/block.build.js:894
 #: blocks/src/directory/block.js:354
+#: blocks/dist/directory/block.build.js:1608
+#: blocks/dist/directory/block.build.js:894
 msgid "DESC"
 msgstr ""
 
 #: blocks/directory/block.js:274
 #: blocks/src/directory/block.js:273
-#: blocks/dist/directory/block.build.js:1643
 #: blocks/src/directory/block.js:343
-#: blocks/dist/directory/block.build.js:911
 #: blocks/src/directory/block.js:373
+#: blocks/dist/directory/block.build.js:1643
+#: blocks/dist/directory/block.build.js:911
 msgid "Membership Directory"
 msgstr ""
 
@@ -739,51 +750,51 @@ msgstr ""
 #: blocks/profile/block.js:228
 #: blocks/profile/block.js:229
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/directory/block.js:280
-#: blocks/src/profile/block.js:229
-#: blocks/dist/directory/block.build.js:1657
 #: blocks/dist/profile/block.build.js:713
-#: blocks/src/directory/block.js:350
-#: blocks/src/profile/block.js:301
-#: blocks/dist/directory/block.build.js:918
 #: blocks/dist/profile/block.build.js:466
+#: blocks/src/directory/block.js:280
+#: blocks/src/directory/block.js:350
 #: blocks/src/directory/block.js:380
+#: blocks/src/profile/block.js:229
+#: blocks/src/profile/block.js:301
 #: blocks/src/profile/block.js:326
+#: blocks/dist/directory/block.build.js:1657
+#: blocks/dist/directory/block.build.js:918
 msgid "Example data for reference purposes only. Any resemblance to actual persons, living or dead is purely coincidental."
 msgstr ""
 
 #: blocks/profile/block.js:25
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:25
 #: blocks/dist/profile/block.build.js:335
 #: blocks/dist/profile/block.build.js:190
+#: blocks/src/profile/block.js:25
 msgid "Member Profile"
 msgstr ""
 
 #: blocks/profile/block.js:26
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:26
 #: blocks/dist/profile/block.build.js:336
 #: blocks/dist/profile/block.build.js:191
+#: blocks/src/profile/block.js:26
 msgid "Display a profile for a Member."
 msgstr ""
 
 #: blocks/profile/block.js:95
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:95
 #: blocks/dist/profile/block.build.js:446
-#: blocks/src/profile/block.js:119
 #: blocks/dist/profile/block.build.js:284
+#: blocks/src/profile/block.js:95
+#: blocks/src/profile/block.js:119
 msgid "Display Settings"
 msgstr ""
 
 #: blocks/profile/block.js:163
 #: blocks/profile/block.js:164
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:164
 #: blocks/dist/profile/block.build.js:536
-#: blocks/src/profile/block.js:188
 #: blocks/dist/profile/block.build.js:353
+#: blocks/src/profile/block.js:164
+#: blocks/src/profile/block.js:188
 #: blocks/src/profile/block.js:201
 msgid "Set this to a user ID to show a profile of a specific user. Leave blank for current user."
 msgstr ""
@@ -791,10 +802,10 @@ msgstr ""
 #: blocks/profile/block.js:174
 #: blocks/profile/block.js:175
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:175
 #: blocks/dist/profile/block.build.js:604
-#: blocks/src/profile/block.js:243
 #: blocks/dist/profile/block.build.js:408
+#: blocks/src/profile/block.js:175
+#: blocks/src/profile/block.js:243
 #: blocks/src/profile/block.js:268
 msgid "Accepts a list of label names and metakeys per line. (i.e. Label,meta_key)"
 msgstr ""
@@ -802,10 +813,10 @@ msgstr ""
 #: blocks/profile/block.js:179
 #: blocks/profile/block.js:180
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:180
 #: blocks/dist/profile/block.build.js:624
-#: blocks/src/profile/block.js:252
 #: blocks/dist/profile/block.build.js:417
+#: blocks/src/profile/block.js:180
+#: blocks/src/profile/block.js:252
 #: blocks/src/profile/block.js:277
 msgid "Membership Profile"
 msgstr ""
@@ -813,10 +824,10 @@ msgstr ""
 #: blocks/profile/block.js:185
 #: blocks/profile/block.js:186
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:186
 #: blocks/dist/profile/block.build.js:649
-#: blocks/src/profile/block.js:258
 #: blocks/dist/profile/block.build.js:423
+#: blocks/src/profile/block.js:186
+#: blocks/src/profile/block.js:258
 #: blocks/src/profile/block.js:283
 msgid "August Dibble"
 msgstr ""
@@ -824,10 +835,10 @@ msgstr ""
 #: blocks/profile/block.js:195
 #: blocks/profile/block.js:196
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:196
 #: blocks/dist/profile/block.build.js:667
-#: blocks/src/profile/block.js:268
 #: blocks/dist/profile/block.build.js:433
+#: blocks/src/profile/block.js:196
+#: blocks/src/profile/block.js:268
 #: blocks/src/profile/block.js:293
 msgid "August.Dibble@mail.com"
 msgstr ""
@@ -835,10 +846,10 @@ msgstr ""
 #: blocks/profile/block.js:200
 #: blocks/profile/block.js:201
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:201
 #: blocks/dist/profile/block.build.js:676
-#: blocks/src/profile/block.js:273
 #: blocks/dist/profile/block.build.js:438
+#: blocks/src/profile/block.js:201
+#: blocks/src/profile/block.js:273
 #: blocks/src/profile/block.js:298
 msgid "Free"
 msgstr ""
@@ -846,10 +857,10 @@ msgstr ""
 #: blocks/profile/block.js:205
 #: blocks/profile/block.js:206
 #: blocks/dist/profile/block.build.js:1
-#: blocks/src/profile/block.js:206
 #: blocks/dist/profile/block.build.js:685
-#: blocks/src/profile/block.js:278
 #: blocks/dist/profile/block.build.js:443
+#: blocks/src/profile/block.js:206
+#: blocks/src/profile/block.js:278
 #: blocks/src/profile/block.js:303
 msgid "Jan 21, 2019"
 msgstr ""
@@ -866,6 +877,7 @@ msgstr ""
 #: templates/profile.php:252
 #: templates/profile.php:258
 #: templates/profile.php:262
+#: templates/profile.php:257
 msgid "Edit Profile"
 msgstr ""
 
@@ -961,14 +973,15 @@ msgstr ""
 
 #: includes/search.php:26
 #: includes/search.php:30
+#: includes/search.php:32
 msgid "Submit"
 msgstr ""
 
 #: templates/directory.php:30
-#: templates/profile.php:29
 #: templates/directory.php:36
-#: templates/profile.php:36
 #: templates/directory.php:40
+#: templates/profile.php:29
+#: templates/profile.php:36
 #: templates/profile.php:40
 msgid "Admin Only Alert: You must activate Paid Memberships Pro to use the Member Directory Add On."
 msgstr ""
@@ -981,6 +994,7 @@ msgstr ""
 #: templates/directory.php:213
 #: templates/directory.php:307
 #: templates/directory.php:321
+#: templates/directory.php:320
 #, php-format
 msgid "Profiles Within %s."
 msgstr ""
@@ -993,6 +1007,7 @@ msgstr ""
 #: templates/directory.php:238
 #: templates/directory.php:332
 #: templates/directory.php:346
+#: templates/directory.php:345
 #, php-format
 msgid "No matching profiles found within <em>%s</em>."
 msgstr ""
@@ -1004,6 +1019,7 @@ msgstr ""
 #: templates/directory.php:247
 #: templates/directory.php:341
 #: templates/directory.php:355
+#: templates/directory.php:354
 msgid "No matching profiles found."
 msgstr ""
 
@@ -1035,6 +1051,7 @@ msgstr ""
 #: templates/directory.php:500
 #: templates/directory.php:551
 #: templates/directory.php:565
+#: templates/directory.php:564
 msgid "Member Directory Pagination"
 msgstr ""
 
@@ -1102,85 +1119,85 @@ msgid "This map could not be loaded. Please ensure that you have entered your Go
 msgstr ""
 
 #: blocks/dist/directory/block.build.js:1497
-#: blocks/dist/profile/block.build.js:539
-#: blocks/src/directory/block.js:248
-#: blocks/src/profile/block.js:193
 #: blocks/dist/directory/block.build.js:816
+#: blocks/dist/profile/block.build.js:539
 #: blocks/dist/profile/block.build.js:358
 #: blocks/dist/profile/block.build.js:1
+#: blocks/src/directory/block.js:248
 #: blocks/src/directory/block.js:260
+#: blocks/src/profile/block.js:193
 #: blocks/src/profile/block.js:206
 msgid "Map Options"
 msgstr ""
 
 #: blocks/dist/directory/block.build.js:1499
-#: blocks/dist/profile/block.build.js:541
-#: blocks/src/directory/block.js:250
-#: blocks/src/profile/block.js:195
 #: blocks/dist/directory/block.build.js:818
+#: blocks/dist/profile/block.build.js:541
 #: blocks/dist/profile/block.build.js:360
 #: blocks/dist/profile/block.build.js:1
+#: blocks/src/directory/block.js:250
 #: blocks/src/directory/block.js:263
+#: blocks/src/profile/block.js:195
 #: blocks/src/profile/block.js:209
 msgid "Show Map"
 msgstr ""
 
 #: blocks/dist/directory/block.build.js:1507
-#: blocks/dist/profile/block.build.js:549
-#: blocks/src/directory/block.js:256
-#: blocks/src/profile/block.js:201
 #: blocks/dist/directory/block.build.js:824
+#: blocks/dist/profile/block.build.js:549
 #: blocks/dist/profile/block.build.js:366
 #: blocks/dist/profile/block.build.js:1
+#: blocks/src/directory/block.js:256
 #: blocks/src/directory/block.js:271
+#: blocks/src/profile/block.js:201
 #: blocks/src/profile/block.js:217
 msgid "Map Zoom"
 msgstr ""
 
 #: blocks/dist/directory/block.build.js:1516
-#: blocks/dist/profile/block.build.js:558
-#: blocks/src/directory/block.js:263
-#: blocks/src/profile/block.js:208
 #: blocks/dist/directory/block.build.js:831
+#: blocks/dist/profile/block.build.js:558
 #: blocks/dist/profile/block.build.js:373
 #: blocks/dist/profile/block.build.js:1
+#: blocks/src/directory/block.js:263
 #: blocks/src/directory/block.js:280
+#: blocks/src/profile/block.js:208
 #: blocks/src/profile/block.js:226
 msgid "Map Height"
 msgstr ""
 
 #: blocks/dist/directory/block.build.js:1525
-#: blocks/dist/profile/block.build.js:567
-#: blocks/src/directory/block.js:270
-#: blocks/src/profile/block.js:215
 #: blocks/dist/directory/block.build.js:838
+#: blocks/dist/profile/block.build.js:567
 #: blocks/dist/profile/block.build.js:380
 #: blocks/dist/profile/block.build.js:1
+#: blocks/src/directory/block.js:270
 #: blocks/src/directory/block.js:289
+#: blocks/src/profile/block.js:215
 #: blocks/src/profile/block.js:235
 msgid "Map Width"
 msgstr ""
 
 #: blocks/dist/directory/block.build.js:1534
-#: blocks/dist/profile/block.build.js:576
-#: blocks/src/directory/block.js:277
-#: blocks/src/profile/block.js:222
 #: blocks/dist/directory/block.build.js:845
+#: blocks/dist/profile/block.build.js:576
 #: blocks/dist/profile/block.build.js:387
 #: blocks/dist/profile/block.build.js:1
+#: blocks/src/directory/block.js:277
 #: blocks/src/directory/block.js:298
+#: blocks/src/profile/block.js:222
 #: blocks/src/profile/block.js:244
 msgid "Max Zoom Level"
 msgstr ""
 
 #: blocks/dist/directory/block.build.js:1543
-#: blocks/dist/profile/block.build.js:585
-#: blocks/src/directory/block.js:284
-#: blocks/src/profile/block.js:229
 #: blocks/dist/directory/block.build.js:852
+#: blocks/dist/profile/block.build.js:585
 #: blocks/dist/profile/block.build.js:394
 #: blocks/dist/profile/block.build.js:1
+#: blocks/src/directory/block.js:284
 #: blocks/src/directory/block.js:307
+#: blocks/src/profile/block.js:229
 #: blocks/src/profile/block.js:253
 msgid "Infowindow Width"
 msgstr ""
@@ -1218,4 +1235,8 @@ msgstr ""
 #: templates/profile.php:64
 #: templates/profile.php:68
 msgid "This profile is not available."
+msgstr ""
+
+#: blocks/blocks.php:40
+msgid "Sorry, you are not allowed to render this block."
 msgstr ""
