@@ -624,6 +624,25 @@ function pmpromd_prepare_elements_array( $elements ) {
 }
 
 /**
+ * Check whether directories and profiles may show and search a user meta key.
+ *
+ * @since TBD
+ *
+ * @param string $meta_key The user meta key.
+ * @return bool True if the key may be shown.
+ */
+function pmpromd_is_allowed_user_meta( $meta_key ) {
+	// Registered User Fields can be shown, unless only admins can see them on the profile.
+	$user_field = class_exists( 'PMPro_Field_Group' ) ? PMPro_Field_Group::get_field( $meta_key ) : pmpro_get_user_field( $meta_key );
+	if ( ! empty( $user_field ) ) {
+		return ! in_array( $user_field->profile, array( 'admins', 'admin', 'only_admin' ), true );
+	}
+
+	// Otherwise, only the standard WordPress profile fields can be shown.
+	return in_array( $meta_key, array( 'first_name', 'last_name', 'nickname', 'description' ), true );
+}
+
+/**
  * Get the value of a specific element from a string of HTML.
  */
 function pmpromd_get_display_value( $element, $pu, $displayed_levels = null ) {
@@ -646,7 +665,10 @@ function pmpromd_get_display_value( $element, $pu, $displayed_levels = null ) {
 	// Yes, this is a user field. Check that the user has the required level for this field.
 	if ( ! empty( $user_field ) ) {
 
-		if ( ! empty( $user_field->levels ) && ! pmpro_hasMembershipLevel( $user_field->levels, $pu->ID ) ) {
+		if ( ! pmpromd_is_allowed_user_meta( $element ) ) {
+			// Only admins can see this field on the profile.
+			$value = '';
+		} elseif ( ! empty( $user_field->levels ) && ! pmpro_hasMembershipLevel( $user_field->levels, $pu->ID ) ) {
 			// The user does not have the required level for this field.
 			$value = '';
 		} else {
@@ -723,23 +745,6 @@ function pmpromd_get_display_value( $element, $pu, $displayed_levels = null ) {
 			case 'membership_enddate':
 				$value = $enddate;
 				break;
-			case 'pmpro_billing_address':
-				_doing_it_wrong( __FUNCTION__, esc_html__( 'The show_billing attribute is deprecated. We recommend collecting member addresses using the Mailing Address Add On or through User Fields.', 'pmpro-member-directory' ), '2.0' );
-				// Escape each part since pmpro_formatAddress() returns HTML and doesn't escape the values.
-				$value = pmpro_formatAddress(
-					esc_html( trim( $pu->pmpro_bfirstname . ' ' . $pu->pmpro_blastname ) ),
-					esc_html( $pu->pmpro_baddress1 ),
-					esc_html( $pu->pmpro_baddress2 ),
-					esc_html( $pu->pmpro_bcity ),
-					esc_html( $pu->pmpro_bstate ),
-					esc_html( $pu->pmpro_bzipcode ),
-					esc_html( $pu->pmpro_bcountry ),
-					esc_html( $pu->pmpro_bphone )
-				);
-				break;
-			case 'pmpro_bphone':
-				_doing_it_wrong( __FUNCTION__, esc_html__( 'The show_phone attribute is deprecated. We recommend collecting member phone numbers through a User Field.', 'pmpro-member-directory' ), '2.0' );
-				break;
 			case 'pmpro_shipping_address':
 			case 'pmpro_mailing_address':
 				// Escape each part since pmpro_formatAddress() returns HTML and doesn't escape the values.
@@ -772,8 +777,8 @@ function pmpromd_get_display_value( $element, $pu, $displayed_levels = null ) {
 				if ( in_array( $element, $user_column_fields ) ) {
 					$value = $pu->data->$element;
 				}
-			} else {
-				// This is a usermeta field.
+			} elseif ( pmpromd_is_allowed_user_meta( $element ) ) {
+				// This is a usermeta field that may be shown.
 				$value = $pu->$element;
 			}
 

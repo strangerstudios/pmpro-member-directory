@@ -157,6 +157,20 @@ function pmpromd_maybe_strip_shortcodes( $content ) {
 		$content = preg_replace( $blockWrapperPatterns, '', $content );
 	} while ( $content !== $previous_content );
 
+	// When a post is shown, block comments and empty [embed] shortcodes are removed before other shortcodes run,
+	// which can join text split by them into a shortcode. Check a copy with them removed, and if that reveals
+	// a shortcode, keep the stripped copy instead. Only content hiding a shortcode this way is changed.
+	$joined_content = preg_replace( array( '/<!--\s*\/?wp:.*?-->/s', '/\[embed\b[^\]]*\]\s*\[\/embed\]/i' ), '', $content );
+	$stripped_joined_content = $joined_content;
+	do {
+		$previous_content = $stripped_joined_content;
+		$stripped_joined_content = preg_replace( $blockWrapperPatterns, '', $stripped_joined_content );
+	} while ( $stripped_joined_content !== $previous_content );
+
+	if ( $stripped_joined_content !== $joined_content ) {
+		$content = $stripped_joined_content;
+	}
+
 	return $content;
 }
 // Run last so that kses and other save filters can't rebuild a shortcode or block after it is stripped.

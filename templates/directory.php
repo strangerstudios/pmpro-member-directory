@@ -202,15 +202,12 @@ if ( $s ) {
 		} elseif ( in_array( $field, array( 'avatar', 'display_name', 'membership_name', 'membership_startdate', 'membership_enddate', 'user_registered', 'ID' ), true ) ) {
 			// These elements aren't usermeta, so there's nothing to search.
 			continue;
-		} elseif ( 'pmpro_billing_address' === $field ) {
-			foreach ( $address_meta_keys as $address_meta_key ) {
-				$search_meta_keys[] = 'pmpro_b' . $address_meta_key;
-			}
 		} elseif ( in_array( $field, array( 'pmpro_shipping_address', 'pmpro_mailing_address' ), true ) ) {
 			foreach ( $address_meta_keys as $address_meta_key ) {
 				$search_meta_keys[] = 'pmpro_s' . $address_meta_key;
 			}
-		} else {
+		} elseif ( pmpromd_is_allowed_user_meta( $field ) ) {
+			// Only search user meta that can be shown, so that search can't be used to guess other user meta.
 			$search_meta_keys[] = $field;
 		}
 	}
