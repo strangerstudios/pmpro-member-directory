@@ -183,7 +183,9 @@ $sql_parts['GROUP'] = "GROUP BY u.ID ";
 
 // Clean up order_by to only include text, underscores and periods.
 $order_by = preg_replace('/[^a-z._]/', '', $order_by);
-$sql_parts['ORDER'] = "ORDER BY " . esc_sql($order_by) . " " . esc_sql($order) . " ";
+// Map the legacy joindate alias to the registration date column.
+$sql_order_by = ( 'joindate' === $order_by ) ? 'u.user_registered' : $order_by;
+$sql_parts['ORDER'] = "ORDER BY " . esc_sql($sql_order_by) . " " . esc_sql($order) . " ";
 
 $sql_parts['LIMIT'] = "LIMIT $start, $limit";
 
