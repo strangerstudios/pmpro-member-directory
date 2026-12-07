@@ -626,7 +626,7 @@ function pmpromd_prepare_elements_array( $elements ) {
 /**
  * Check whether directories and profiles may show and search a user meta key.
  *
- * @since TBD
+ * @since 2.4
  *
  * @param string $meta_key The user meta key.
  * @return bool True if the key may be shown.

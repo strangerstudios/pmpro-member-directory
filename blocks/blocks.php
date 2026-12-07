@@ -27,7 +27,7 @@ add_action( 'enqueue_block_editor_assets', 'pmpromd_register_profile_styling' );
  * The block editor doesn't use the renderer for these blocks, and it runs their render callbacks for any user
  * who can edit posts, without the content ever being saved.
  *
- * @since TBD
+ * @since 2.4
  *
  * @param mixed           $result  Response to replace the requested version with.
  * @param WP_REST_Server  $server  Server instance.

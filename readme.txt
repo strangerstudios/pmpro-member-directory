@@ -3,7 +3,7 @@ Contributors: strangerstudios
 Tags: pmpro, paid memberships pro, members, directory
 Requires at least: 5.2
 Tested up to: 7.1
-Stable tag: 2.3.4
+Stable tag: 2.4
 
 Add a robust Member Directory and Profiles to Your Membership Site - with attributes to customize the display.
 
@@ -72,6 +72,14 @@ Please post it in the issues section of GitHub and we'll fix it as soon as we ca
 Please visit our premium support site at http://www.paidmembershipspro.com for more documentation and our support forums.
 
 == Changelog ==
+= 2.4 - 2026-12-07 =
+* SECURITY: Directories and profiles now only show and search registered User Fields that aren't admin-only, plus first name, last name, nickname and bio. #248 (@dparker1005)
+* SECURITY: Removed the output of the deprecated `show_billing` and `show_phone` profile attributes. #248 (@dparker1005)
+* SECURITY: Only users with the `pmpro_memberslist` capability can render the Directory and Profile blocks through the REST block renderer. #248 (@dparker1005)
+* SECURITY: Improved removal of the Directory and Profile shortcodes from content saved by users who can't edit users. #248 (@dparker1005)
+* BUG FIX: Fixed an issue where ordering the directory by Join Date showed no results. #246 (@dparker1005)
+* BUG FIX: Search results now use the directory's limit instead of always showing 10 results per page. #247 (@dparker1005)
+
 = 2.3.4 - 2026-11-11 =
 * SECURITY: Fixed issues where users without the `edit_users` capability could still save working Directory or Profile shortcodes or blocks by adding HTML that is removed on save, nesting the shortcode in its own name, using an opening and closing block, or adding post meta. #245 (@dparker1005)
 * ENHANCEMENT: Added the `pmpromd_max_limit` filter to set the maximum number of members per page that can be requested with the `limit` URL parameter. The shortcode's own `limit` is never capped. #244 (@dparker1005)
