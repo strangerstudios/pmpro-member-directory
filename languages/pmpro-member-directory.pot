@@ -2,14 +2,14 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Member Directory Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Member Directory Add On 2.3.2\n"
+"Project-Id-Version: Paid Memberships Pro - Member Directory Add On 2.3.4\n"
 "Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
 "Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-29T20:31:43+00:00\n"
+"POT-Creation-Date: 2026-11-11T15:29:55+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: pmpro-member-directory\n"
@@ -60,19 +60,19 @@ msgstr ""
 msgid "Include the shortcode [pmpro_member_profile]."
 msgstr ""
 
-#: includes/admin.php:197
+#: includes/admin.php:203
 msgid "View Documentation"
 msgstr ""
 
-#: includes/admin.php:197
+#: includes/admin.php:203
 msgid "Docs"
 msgstr ""
 
-#: includes/admin.php:198
+#: includes/admin.php:204
 msgid "Visit Customer Support Forum"
 msgstr ""
 
-#: includes/admin.php:198
+#: includes/admin.php:204
 msgid "Support"
 msgstr ""
 
@@ -126,11 +126,11 @@ msgstr ""
 msgid "Country"
 msgstr ""
 
-#: includes/functions.php:685
+#: includes/functions.php:727
 msgid "The show_billing attribute is deprecated. We recommend collecting member addresses using the Mailing Address Add On or through User Fields."
 msgstr ""
 
-#: includes/functions.php:698
+#: includes/functions.php:741
 msgid "The show_phone attribute is deprecated. We recommend collecting member phone numbers through a User Field."
 msgstr ""
 
@@ -146,37 +146,17 @@ msgstr ""
 msgid "Google Maps API Key"
 msgstr ""
 
-#: includes/google-maps/includes/admin.php:55
-msgid "Create a Map ID in the Google Cloud Console"
-msgstr ""
-
-#: includes/google-maps/includes/admin.php:55
-msgid "Optional, but required to use the newer advanced map markers."
-msgstr ""
-
-#: includes/google-maps/includes/admin.php:57
-msgid "Map ID in use."
-msgstr ""
-
-#: includes/google-maps/includes/admin.php:57
-msgid "The map styling is managed in the Google Cloud Console and the styles set through the pmpromd_map_styles filter are ignored."
-msgstr ""
-
-#: includes/google-maps/includes/admin.php:63
-msgid "Google Maps Map ID"
-msgstr ""
-
-#: includes/google-maps/includes/admin.php:163
+#: includes/google-maps/includes/admin.php:133
 msgid "Membership Maps API Key Status"
 msgstr ""
 
-#: includes/google-maps/includes/functions.php:77
+#: includes/google-maps/includes/functions.php:66
 msgid "This map could not be loaded. Please ensure that you have entered your Google Maps API Key and that there are no JavaScript errors on the page."
 msgstr ""
 
-#: includes/google-maps/includes/functions.php:374
-#: templates/directory.php:403
-#: templates/directory.php:456
+#: includes/google-maps/includes/functions.php:312
+#: templates/directory.php:468
+#: templates/directory.php:521
 #: blocks/src/directory/templates/table.js:33
 #: blocks/src/directory/templates/table.js:42
 #: blocks/src/directory/templates/table.js:51
@@ -184,7 +164,7 @@ msgstr ""
 msgid "View Profile"
 msgstr ""
 
-#: includes/google-maps/includes/functions.php:468
+#: includes/google-maps/includes/functions.php:406
 #, php-format
 msgid "There was an error with the Google Maps API: %s"
 msgstr ""
@@ -218,52 +198,17 @@ msgstr ""
 msgid "Admin Only Alert: You must activate Paid Memberships Pro to use the Member Directory Add On."
 msgstr ""
 
-#. translators: placeholder is for search string entered
-#: templates/directory.php:213
-#, php-format
-msgid "Profiles Within %s."
-msgstr ""
-
-#: templates/directory.php:215
-msgid "Viewing All Profiles"
-msgstr ""
-
-#: templates/directory.php:222
-msgid "Showing 1 Result"
-msgstr ""
-
-#. translators: placeholders are for result numbers
-#: templates/directory.php:225
-#, php-format
-msgid "Showing %1$s-%2$s of %3$s Results"
-msgstr ""
-
-#. translators: placeholder is for search string entered
-#: templates/directory.php:238
-#, php-format
-msgid "No matching profiles found within <em>%s</em>."
-msgstr ""
-
-#: templates/directory.php:243
-#: templates/profile.php:250
-msgid "View All Members"
-msgstr ""
-
-#: templates/directory.php:247
-msgid "No matching profiles found."
-msgstr ""
-
-#: templates/directory.php:269
+#: templates/directory.php:115
 #: blocks/src/directory/templates/table.js:16
 msgid "Avatar"
 msgstr ""
 
-#: templates/directory.php:271
+#: templates/directory.php:117
 #: blocks/src/directory/templates/table.js:17
 msgid "Member"
 msgstr ""
 
-#: templates/directory.php:279
+#: templates/directory.php:125
 #: templates/profile.php:112
 #: blocks/dist/profile/block.build.js:1
 #: blocks/src/directory/templates/table.js:18
@@ -271,7 +216,7 @@ msgstr ""
 msgid "Email Address"
 msgstr ""
 
-#: templates/directory.php:283
+#: templates/directory.php:129
 #: templates/profile.php:116
 #: blocks/dist/profile/block.build.js:1
 #: blocks/src/directory/templates/table.js:20
@@ -279,7 +224,7 @@ msgstr ""
 msgid "Level"
 msgstr ""
 
-#: templates/directory.php:286
+#: templates/directory.php:132
 #: templates/profile.php:119
 #: blocks/dist/profile/block.build.js:1
 #: blocks/src/directory/templates/table.js:21
@@ -287,7 +232,42 @@ msgstr ""
 msgid "Start Date"
 msgstr ""
 
-#: templates/directory.php:500
+#. translators: placeholder is for search string entered
+#: templates/directory.php:321
+#, php-format
+msgid "Profiles Within %s."
+msgstr ""
+
+#: templates/directory.php:323
+msgid "Viewing All Profiles"
+msgstr ""
+
+#: templates/directory.php:330
+msgid "Showing 1 Result"
+msgstr ""
+
+#. translators: placeholders are for result numbers
+#: templates/directory.php:333
+#, php-format
+msgid "Showing %1$s-%2$s of %3$s Results"
+msgstr ""
+
+#. translators: placeholder is for search string entered
+#: templates/directory.php:346
+#, php-format
+msgid "No matching profiles found within <em>%s</em>."
+msgstr ""
+
+#: templates/directory.php:351
+#: templates/profile.php:250
+msgid "View All Members"
+msgstr ""
+
+#: templates/directory.php:355
+msgid "No matching profiles found."
+msgstr ""
+
+#: templates/directory.php:565
 msgid "Member Directory Pagination"
 msgstr ""
 

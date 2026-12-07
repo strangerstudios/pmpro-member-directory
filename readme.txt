@@ -3,7 +3,7 @@ Contributors: strangerstudios
 Tags: pmpro, paid memberships pro, members, directory
 Requires at least: 5.2
 Tested up to: 7.1
-Stable tag: 2.3.2
+Stable tag: 2.3.4
 
 Add a robust Member Directory and Profiles to Your Membership Site - with attributes to customize the display.
 
@@ -78,6 +78,19 @@ Please visit our premium support site at http://www.paidmembershipspro.com for m
 * ENHANCEMENT: Replaced the bundled marker clusterer with the @googlemaps/markerclusterer library, which works with both the classic and advanced markers. #230 (@faisalahammad)
 * ENHANCEMENT: Marker clusters now draw their own circular icons instead of the bundled cluster images. Clusters are blue, and turn red when they hold more markers than usual. The new `pmpromd_maps_cluster_options` filter can adjust the clustering zoom and radius. #230 (@faisalahammad)
 * BUG FIX: Fixed a race condition where the map could fail to load with "pmpromd_init_map is not a function" when the Google Maps API loaded before our map script. #232 (@faisalahammad)
+
+= 2.3.4 - 2026-11-11 =
+* SECURITY: Fixed issues where users without the `edit_users` capability could still save working Directory or Profile shortcodes or blocks by adding HTML that is removed on save, nesting the shortcode in its own name, using an opening and closing block, or adding post meta. #245 (@dparker1005)
+* ENHANCEMENT: Added the `pmpromd_max_limit` filter to set the maximum number of members per page that can be requested with the `limit` URL parameter. The shortcode's own `limit` is never capped. #244 (@dparker1005)
+
+= 2.3.3 - 2026-10-28 =
+* SECURITY: The directory search now only searches member names and the fields shown in the directory, respects user field level restrictions, and matches search terms literally. #242 (@dparker1005)
+* SECURITY: Member display names and addresses are now escaped before output. #242 (@dparker1005)
+* ENHANCEMENT: Added the `pmpro_member_directory_search_meta_keys` filter to change which user meta the directory search looks in. #242 (@dparker1005)
+* ENHANCEMENT: The `limit` URL parameter on the directory is now capped at 100 or the shortcode's `limit`, whichever is larger. #242 (@dparker1005)
+* BUG FIX: Fixed the profile page title showing the page's own title instead of the member's name when a theme menu location had no menu assigned. #241 (@dparker1005)
+* BUG FIX: Menus no longer re-add the profile page title filter if a site removed it or moved it to another priority. #241 (@dparker1005)
+* BUG FIX: Fixed a database error when the directory page number in the URL was zero or negative. #242 (@dparker1005)
 
 = 2.3.2 - 2026-09-29 =
 * SECURITY: Flushing rewrite rules when Page Settings are saved now requires the proper capability and a nonce. #239 (@dparker1005)
