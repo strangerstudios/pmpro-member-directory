@@ -12,14 +12,14 @@ require_once( "dist/directory/block.php" );
 
 // Block styling
 function pmpromd_register_profile_styling() {
-	wp_enqueue_style(
+	wp_register_style(
 		'pmpromd-block-styling',
 		plugins_url( '/css/blocks.css', __FILE__ ),
 		array(),
 		PMPRO_MEMBER_DIRECTORY_VERSION
 	);
 }
-add_action( 'enqueue_block_editor_assets', 'pmpromd_register_profile_styling' );
+add_action( 'init', 'pmpromd_register_profile_styling' );
 
 /**
  * Only let users who can view member data render the Directory and Profile blocks through the REST block renderer.
