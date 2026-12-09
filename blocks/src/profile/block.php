@@ -17,7 +17,8 @@ function pmpromd_register_profile_block() {
 	wp_register_script( 
 		'pmpromd-profile-block', 
 		plugins_url( 'block.build.js', __FILE__ ), 
-		array( 'wp-i18n', 'wp-element', 'wp-blocks', 'wp-components', 'wp-api', 'wp-block-editor', 'pmpro_admin' )
+		array( 'wp-i18n', 'wp-element', 'wp-blocks', 'wp-components', 'wp-api', 'wp-block-editor', 'pmpro_admin' ),
+		PMPRO_MEMBER_DIRECTORY_VERSION
 	);
 
 	register_block_type( 'pmpro-member-directory/profile', array(
