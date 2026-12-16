@@ -13,7 +13,7 @@ function pmpromd_register_directory_block() {
 	wp_register_script( 
 		'pmpromd-directory-block', 
 		plugins_url( 'block.build.js', __FILE__ ), 
-		array( 'wp-i18n', 'wp-element', 'wp-blocks', 'wp-components', 'wp-api', 'wp-block-editor', 'pmpro_admin' ),
+		array( 'wp-i18n', 'wp-element', 'wp-blocks', 'wp-components', 'wp-api', 'wp-block-editor', 'react-jsx-runtime', 'pmpro_admin' ),
 		PMPRO_MEMBER_DIRECTORY_VERSION
 	);
 
