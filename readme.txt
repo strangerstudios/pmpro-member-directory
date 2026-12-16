@@ -2,8 +2,8 @@
 Contributors: strangerstudios
 Tags: pmpro, paid memberships pro, members, directory
 Requires at least: 6.6
-Tested up to: 7.1
-Stable tag: 2.4
+Tested up to: 7.2
+Stable tag: 2.4.1
 
 Add a robust Member Directory and Profiles to Your Membership Site - with attributes to customize the display.
 
@@ -72,6 +72,10 @@ Please post it in the issues section of GitHub and we'll fix it as soon as we ca
 Please visit our premium support site at http://www.paidmembershipspro.com for more documentation and our support forums.
 
 == Changelog ==
+= 2.4.1 - 2026-12-16 =
+* ENHANCEMENT: Updated the Directory and Profile blocks to block API version 3 for compatibility with the iframed block editor. #249 (@kimcoleman)
+* ENHANCEMENT: Updated the block build tools and raised the minimum WordPress version to 6.6, which the blocks already needed. #250 (@dparker1005)
+
 = 2.4 - 2026-12-07 =
 * SECURITY: Directories and profiles now only show and search registered User Fields that aren't admin-only, plus first name, last name, nickname and bio. #248 (@dparker1005)
 * SECURITY: Removed the output of the deprecated `show_billing` and `show_phone` profile attributes. #248 (@dparker1005)
