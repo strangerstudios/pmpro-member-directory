@@ -17,6 +17,7 @@ const {
 
 const {
   InspectorControls,
+  useBlockProps,
 } = wp.blockEditor;
 
 export default registerBlockType(
@@ -111,7 +112,8 @@ export default registerBlockType(
         },
         edit: props => {
           const { attributes:  { avatar_size, fields, show_avatar, show_bio, show_billing, show_email, show_name, show_level, show_phone, show_search, show_startdate, show_map, map_zoom, map_height, map_width, map_max_zoom, map_infowindow_width, user_id },
-          className, isSelected, setAttributes } = props;
+          isSelected, setAttributes } = props;
+          const blockProps = useBlockProps( { style: { fontFamily: 'arial', fontSize: '14px' } } );
 
           return [
             isSelected && <InspectorControls key="controls">
@@ -269,7 +271,7 @@ export default registerBlockType(
                 />
               </PanelBody>
               </InspectorControls>,
-              <div key="preview" className={ className } style={{ fontFamily: 'arial', fontSize: '14px' } }>
+              <div key="preview" { ...blockProps }>
 				<div className={ !show_map ? "hidden" : "" }>
                   <img src={ require('../components/icons/google-maps-placeholder.png') } alt="Map Placeholder" />
                 </div>
