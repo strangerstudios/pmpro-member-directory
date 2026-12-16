@@ -1,7 +1,7 @@
 === Paid Memberships Pro - Member Directory Add On ===
 Contributors: strangerstudios
 Tags: pmpro, paid memberships pro, members, directory
-Requires at least: 5.2
+Requires at least: 6.6
 Tested up to: 7.1
 Stable tag: 2.4
 
