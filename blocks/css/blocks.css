@@ -48,6 +48,11 @@
 	display:none !important;
 }
 
+.wp-block-pmpro-member-directory-directory .hidden,
+.wp-block-pmpro-member-directory-profile .hidden {
+	display: none;
+}
+
 .col2 {
 	width:45%;
 	display: inline-block;
