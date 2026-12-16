@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-07T20:30:40+00:00\n"
-"Project-Id-Version: Paid Memberships Pro - Member Directory Add On 2.4\n"
+"POT-Creation-Date: 2026-12-16T16:20:42+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Member Directory Add On 2.4.1\n"
 "Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-member-directory\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -255,6 +255,7 @@ msgstr ""
 #: blocks/src/profile/block.js:195
 #: blocks/src/profile/block.js:267
 #: blocks/src/profile/block.js:292
+#: blocks/src/profile/block.js:294
 #: blocks/dist/directory/block.build.js:963
 #: blocks/dist/directory/block.build.js:442
 msgid "Email Address"
@@ -310,6 +311,7 @@ msgstr ""
 #: blocks/src/profile/block.js:200
 #: blocks/src/profile/block.js:272
 #: blocks/src/profile/block.js:297
+#: blocks/src/profile/block.js:299
 #: blocks/dist/directory/block.build.js:969
 #: blocks/dist/directory/block.build.js:444
 msgid "Level"
@@ -353,6 +355,7 @@ msgstr ""
 #: blocks/src/profile/block.js:205
 #: blocks/src/profile/block.js:277
 #: blocks/src/profile/block.js:302
+#: blocks/src/profile/block.js:304
 #: blocks/dist/directory/block.build.js:972
 #: blocks/dist/directory/block.build.js:445
 msgid "Start Date"
@@ -491,6 +494,7 @@ msgstr ""
 #: blocks/src/profile/block.js:190
 #: blocks/src/profile/block.js:262
 #: blocks/src/profile/block.js:287
+#: blocks/src/profile/block.js:289
 msgid "Biographical Info"
 msgstr ""
 
@@ -512,6 +516,7 @@ msgstr ""
 #: blocks/src/profile/block.js:210
 #: blocks/src/profile/block.js:282
 #: blocks/src/profile/block.js:307
+#: blocks/src/profile/block.js:309
 msgid "Address"
 msgstr ""
 
@@ -533,11 +538,13 @@ msgstr ""
 #: blocks/src/profile/block.js:220
 #: blocks/src/profile/block.js:292
 #: blocks/src/profile/block.js:317
+#: blocks/src/profile/block.js:319
 msgid "Phone Number"
 msgstr ""
 
 #: blocks/directory/block.js:31
 #: blocks/src/directory/block.js:30
+#: blocks/src/directory/block.js:31
 #: blocks/dist/directory/block.build.js:1247
 #: blocks/dist/directory/block.build.js:598
 msgid "Members Directory"
@@ -545,6 +552,7 @@ msgstr ""
 
 #: blocks/directory/block.js:32
 #: blocks/src/directory/block.js:31
+#: blocks/src/directory/block.js:32
 #: blocks/dist/directory/block.build.js:1248
 #: blocks/dist/directory/block.build.js:599
 msgid "Display a directory of members."
@@ -554,6 +562,7 @@ msgstr ""
 #: blocks/src/directory/block.js:147
 #: blocks/src/directory/block.js:171
 #: blocks/src/directory/block.js:170
+#: blocks/src/directory/block.js:172
 #: blocks/dist/directory/block.build.js:1397
 #: blocks/dist/directory/block.build.js:739
 msgid "Levels Selected: "
@@ -562,6 +571,7 @@ msgstr ""
 #: blocks/directory/block.js:157
 #: blocks/src/directory/block.js:156
 #: blocks/src/directory/block.js:180
+#: blocks/src/directory/block.js:182
 #: blocks/dist/directory/block.build.js:1402
 #: blocks/dist/directory/block.build.js:748
 msgid "Display Options"
@@ -571,6 +581,7 @@ msgstr ""
 #: blocks/src/directory/block.js:160
 #: blocks/src/directory/block.js:184
 #: blocks/src/directory/block.js:186
+#: blocks/src/directory/block.js:188
 #: blocks/dist/directory/block.build.js:1405
 #: blocks/dist/directory/block.build.js:752
 msgid "Select levels"
@@ -580,6 +591,7 @@ msgstr ""
 #: blocks/src/directory/block.js:161
 #: blocks/src/directory/block.js:185
 #: blocks/src/directory/block.js:187
+#: blocks/src/directory/block.js:189
 #: blocks/dist/directory/block.build.js:1406
 #: blocks/dist/directory/block.build.js:753
 msgid "List of level IDs that allow profiles. Default: All"
@@ -589,6 +601,7 @@ msgstr ""
 #: blocks/src/directory/block.js:172
 #: blocks/src/directory/block.js:196
 #: blocks/src/directory/block.js:200
+#: blocks/src/directory/block.js:202
 #: blocks/dist/directory/block.build.js:1423
 #: blocks/dist/directory/block.build.js:764
 msgid "div"
@@ -598,6 +611,7 @@ msgstr ""
 #: blocks/src/directory/block.js:173
 #: blocks/src/directory/block.js:197
 #: blocks/src/directory/block.js:201
+#: blocks/src/directory/block.js:203
 #: blocks/dist/directory/block.build.js:1426
 #: blocks/dist/directory/block.build.js:765
 msgid "table"
@@ -607,6 +621,7 @@ msgstr ""
 #: blocks/src/directory/block.js:174
 #: blocks/src/directory/block.js:198
 #: blocks/src/directory/block.js:202
+#: blocks/src/directory/block.js:204
 #: blocks/dist/directory/block.build.js:1429
 #: blocks/dist/directory/block.build.js:766
 msgid "2col"
@@ -616,6 +631,7 @@ msgstr ""
 #: blocks/src/directory/block.js:175
 #: blocks/src/directory/block.js:199
 #: blocks/src/directory/block.js:203
+#: blocks/src/directory/block.js:205
 #: blocks/dist/directory/block.build.js:1432
 #: blocks/dist/directory/block.build.js:767
 msgid "3col"
@@ -625,6 +641,7 @@ msgstr ""
 #: blocks/src/directory/block.js:176
 #: blocks/src/directory/block.js:200
 #: blocks/src/directory/block.js:204
+#: blocks/src/directory/block.js:206
 #: blocks/dist/directory/block.build.js:1435
 #: blocks/dist/directory/block.build.js:768
 msgid "4col"
@@ -639,9 +656,11 @@ msgstr ""
 #: blocks/src/directory/block.js:225
 #: blocks/src/directory/block.js:292
 #: blocks/src/directory/block.js:315
+#: blocks/src/directory/block.js:317
 #: blocks/src/profile/block.js:169
 #: blocks/src/profile/block.js:237
 #: blocks/src/profile/block.js:261
+#: blocks/src/profile/block.js:263
 #: blocks/dist/directory/block.build.js:1553
 #: blocks/dist/directory/block.build.js:860
 msgid "Extra Fields"
@@ -651,6 +670,7 @@ msgstr ""
 #: blocks/src/directory/block.js:236
 #: blocks/src/directory/block.js:303
 #: blocks/src/directory/block.js:327
+#: blocks/src/directory/block.js:329
 #: blocks/dist/directory/block.build.js:1565
 #: blocks/dist/directory/block.build.js:871
 msgid "Filtering Options"
@@ -660,6 +680,7 @@ msgstr ""
 #: blocks/src/directory/block.js:243
 #: blocks/src/directory/block.js:310
 #: blocks/src/directory/block.js:336
+#: blocks/src/directory/block.js:338
 #: blocks/dist/directory/block.build.js:1575
 #: blocks/dist/directory/block.build.js:878
 msgid "Display Name"
@@ -669,6 +690,7 @@ msgstr ""
 #: blocks/src/directory/block.js:244
 #: blocks/src/directory/block.js:311
 #: blocks/src/directory/block.js:337
+#: blocks/src/directory/block.js:339
 #: blocks/dist/directory/block.build.js:1578
 #: blocks/dist/directory/block.build.js:879
 msgid "User Email"
@@ -678,6 +700,7 @@ msgstr ""
 #: blocks/src/directory/block.js:245
 #: blocks/src/directory/block.js:312
 #: blocks/src/directory/block.js:338
+#: blocks/src/directory/block.js:340
 #: blocks/dist/directory/block.build.js:1581
 #: blocks/dist/directory/block.build.js:880
 msgid "User Login"
@@ -687,6 +710,7 @@ msgstr ""
 #: blocks/src/directory/block.js:246
 #: blocks/src/directory/block.js:313
 #: blocks/src/directory/block.js:339
+#: blocks/src/directory/block.js:341
 #: blocks/dist/directory/block.build.js:1584
 #: blocks/dist/directory/block.build.js:881
 msgid "User Registered"
@@ -696,6 +720,7 @@ msgstr ""
 #: blocks/src/directory/block.js:247
 #: blocks/src/directory/block.js:314
 #: blocks/src/directory/block.js:340
+#: blocks/src/directory/block.js:342
 #: blocks/dist/directory/block.build.js:1587
 #: blocks/dist/directory/block.build.js:882
 msgid "Membership Level"
@@ -705,6 +730,7 @@ msgstr ""
 #: blocks/src/directory/block.js:248
 #: blocks/src/directory/block.js:315
 #: blocks/src/directory/block.js:341
+#: blocks/src/directory/block.js:343
 #: blocks/dist/directory/block.build.js:1590
 #: blocks/dist/directory/block.build.js:883
 msgid "Membership Start Date"
@@ -714,6 +740,7 @@ msgstr ""
 #: blocks/src/directory/block.js:249
 #: blocks/src/directory/block.js:316
 #: blocks/src/directory/block.js:342
+#: blocks/src/directory/block.js:344
 #: blocks/dist/directory/block.build.js:1593
 #: blocks/dist/directory/block.build.js:884
 msgid "Join Date"
@@ -723,6 +750,7 @@ msgstr ""
 #: blocks/src/directory/block.js:258
 #: blocks/src/directory/block.js:325
 #: blocks/src/directory/block.js:353
+#: blocks/src/directory/block.js:355
 #: blocks/dist/directory/block.build.js:1605
 #: blocks/dist/directory/block.build.js:893
 msgid "ASC"
@@ -732,6 +760,7 @@ msgstr ""
 #: blocks/src/directory/block.js:259
 #: blocks/src/directory/block.js:326
 #: blocks/src/directory/block.js:354
+#: blocks/src/directory/block.js:356
 #: blocks/dist/directory/block.build.js:1608
 #: blocks/dist/directory/block.build.js:894
 msgid "DESC"
@@ -741,6 +770,7 @@ msgstr ""
 #: blocks/src/directory/block.js:273
 #: blocks/src/directory/block.js:343
 #: blocks/src/directory/block.js:373
+#: blocks/src/directory/block.js:375
 #: blocks/dist/directory/block.build.js:1643
 #: blocks/dist/directory/block.build.js:911
 msgid "Membership Directory"
@@ -755,9 +785,11 @@ msgstr ""
 #: blocks/src/directory/block.js:280
 #: blocks/src/directory/block.js:350
 #: blocks/src/directory/block.js:380
+#: blocks/src/directory/block.js:382
 #: blocks/src/profile/block.js:229
 #: blocks/src/profile/block.js:301
 #: blocks/src/profile/block.js:326
+#: blocks/src/profile/block.js:328
 #: blocks/dist/directory/block.build.js:1657
 #: blocks/dist/directory/block.build.js:918
 msgid "Example data for reference purposes only. Any resemblance to actual persons, living or dead is purely coincidental."
@@ -768,6 +800,7 @@ msgstr ""
 #: blocks/dist/profile/block.build.js:335
 #: blocks/dist/profile/block.build.js:190
 #: blocks/src/profile/block.js:25
+#: blocks/src/profile/block.js:26
 msgid "Member Profile"
 msgstr ""
 
@@ -776,6 +809,7 @@ msgstr ""
 #: blocks/dist/profile/block.build.js:336
 #: blocks/dist/profile/block.build.js:191
 #: blocks/src/profile/block.js:26
+#: blocks/src/profile/block.js:27
 msgid "Display a profile for a Member."
 msgstr ""
 
@@ -785,6 +819,7 @@ msgstr ""
 #: blocks/dist/profile/block.build.js:284
 #: blocks/src/profile/block.js:95
 #: blocks/src/profile/block.js:119
+#: blocks/src/profile/block.js:121
 msgid "Display Settings"
 msgstr ""
 
@@ -796,6 +831,7 @@ msgstr ""
 #: blocks/src/profile/block.js:164
 #: blocks/src/profile/block.js:188
 #: blocks/src/profile/block.js:201
+#: blocks/src/profile/block.js:203
 msgid "Set this to a user ID to show a profile of a specific user. Leave blank for current user."
 msgstr ""
 
@@ -807,6 +843,7 @@ msgstr ""
 #: blocks/src/profile/block.js:175
 #: blocks/src/profile/block.js:243
 #: blocks/src/profile/block.js:268
+#: blocks/src/profile/block.js:270
 msgid "Accepts a list of label names and metakeys per line. (i.e. Label,meta_key)"
 msgstr ""
 
@@ -818,6 +855,7 @@ msgstr ""
 #: blocks/src/profile/block.js:180
 #: blocks/src/profile/block.js:252
 #: blocks/src/profile/block.js:277
+#: blocks/src/profile/block.js:279
 msgid "Membership Profile"
 msgstr ""
 
@@ -829,6 +867,7 @@ msgstr ""
 #: blocks/src/profile/block.js:186
 #: blocks/src/profile/block.js:258
 #: blocks/src/profile/block.js:283
+#: blocks/src/profile/block.js:285
 msgid "August Dibble"
 msgstr ""
 
@@ -840,6 +879,7 @@ msgstr ""
 #: blocks/src/profile/block.js:196
 #: blocks/src/profile/block.js:268
 #: blocks/src/profile/block.js:293
+#: blocks/src/profile/block.js:295
 msgid "August.Dibble@mail.com"
 msgstr ""
 
@@ -851,6 +891,7 @@ msgstr ""
 #: blocks/src/profile/block.js:201
 #: blocks/src/profile/block.js:273
 #: blocks/src/profile/block.js:298
+#: blocks/src/profile/block.js:300
 msgid "Free"
 msgstr ""
 
@@ -862,6 +903,7 @@ msgstr ""
 #: blocks/src/profile/block.js:206
 #: blocks/src/profile/block.js:278
 #: blocks/src/profile/block.js:303
+#: blocks/src/profile/block.js:305
 msgid "Jan 21, 2019"
 msgstr ""
 
@@ -1125,8 +1167,10 @@ msgstr ""
 #: blocks/dist/profile/block.build.js:1
 #: blocks/src/directory/block.js:248
 #: blocks/src/directory/block.js:260
+#: blocks/src/directory/block.js:262
 #: blocks/src/profile/block.js:193
 #: blocks/src/profile/block.js:206
+#: blocks/src/profile/block.js:208
 msgid "Map Options"
 msgstr ""
 
@@ -1137,8 +1181,10 @@ msgstr ""
 #: blocks/dist/profile/block.build.js:1
 #: blocks/src/directory/block.js:250
 #: blocks/src/directory/block.js:263
+#: blocks/src/directory/block.js:265
 #: blocks/src/profile/block.js:195
 #: blocks/src/profile/block.js:209
+#: blocks/src/profile/block.js:211
 msgid "Show Map"
 msgstr ""
 
@@ -1149,8 +1195,10 @@ msgstr ""
 #: blocks/dist/profile/block.build.js:1
 #: blocks/src/directory/block.js:256
 #: blocks/src/directory/block.js:271
+#: blocks/src/directory/block.js:273
 #: blocks/src/profile/block.js:201
 #: blocks/src/profile/block.js:217
+#: blocks/src/profile/block.js:219
 msgid "Map Zoom"
 msgstr ""
 
@@ -1161,8 +1209,10 @@ msgstr ""
 #: blocks/dist/profile/block.build.js:1
 #: blocks/src/directory/block.js:263
 #: blocks/src/directory/block.js:280
+#: blocks/src/directory/block.js:282
 #: blocks/src/profile/block.js:208
 #: blocks/src/profile/block.js:226
+#: blocks/src/profile/block.js:228
 msgid "Map Height"
 msgstr ""
 
@@ -1173,8 +1223,10 @@ msgstr ""
 #: blocks/dist/profile/block.build.js:1
 #: blocks/src/directory/block.js:270
 #: blocks/src/directory/block.js:289
+#: blocks/src/directory/block.js:291
 #: blocks/src/profile/block.js:215
 #: blocks/src/profile/block.js:235
+#: blocks/src/profile/block.js:237
 msgid "Map Width"
 msgstr ""
 
@@ -1185,8 +1237,10 @@ msgstr ""
 #: blocks/dist/profile/block.build.js:1
 #: blocks/src/directory/block.js:277
 #: blocks/src/directory/block.js:298
+#: blocks/src/directory/block.js:300
 #: blocks/src/profile/block.js:222
 #: blocks/src/profile/block.js:244
+#: blocks/src/profile/block.js:246
 msgid "Max Zoom Level"
 msgstr ""
 
@@ -1197,8 +1251,10 @@ msgstr ""
 #: blocks/dist/profile/block.build.js:1
 #: blocks/src/directory/block.js:284
 #: blocks/src/directory/block.js:307
+#: blocks/src/directory/block.js:309
 #: blocks/src/profile/block.js:229
 #: blocks/src/profile/block.js:253
+#: blocks/src/profile/block.js:255
 msgid "Infowindow Width"
 msgstr ""
 
